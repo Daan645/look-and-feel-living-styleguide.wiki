@@ -5,29 +5,35 @@
 
 
 **Typography**
-Headings: headings, titels, subtitles, ...
-Text elements: paragraphs, blockquotes, ...
-Lists: bulleted, numbered, definition, ...
+* Headings: headings, titels, subtitles, ...
+* Text elements: paragraphs, blockquotes, ...
+* Lists: bulleted, numbered, definition, ...
+
 **Images**
-Logo's
-Icons
-Content images: different content images with borders, white space, ...
-Image with captions
+* Logo's
+* Icons
+* Content images: different content images with borders, white space, ...
+* Image with captions
+
 **Media**
-Video player
-Audio player
-Slideshow players
+* Video player
+* Audio player
+* Slideshow players
+
 **Tables**
+
 **Buttons**
+
 **Forms**
-Text inputs: text, email, url, password, ...
-Select menu's
-Radio/Checkbox Inputs
+* Text inputs: text, email, url, password, ...
+* Select menu's
+* Radio/Checkbox Inputs
+
 **Navigation**
-Primary Navigation
-Tabs
-Breadcrumbs
+* Primary Navigation
+* Tabs
+* Breadcrumbs
+
 **Components**
-Carousels
-Accordions
-...
+* Carousels
+* Accordions
