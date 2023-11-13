@@ -10,7 +10,7 @@
 * Lists: bulleted, numbered, definition, ...
 
 **Images**
-* Logo's
+* Logo van het bedrijf spatwater wordt er de kleuren blauw en wit gebruikt
 * Icons
 * Content images: different content images with borders, white space, ...
 * Image with captions
