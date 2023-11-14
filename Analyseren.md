@@ -1,8 +1,5 @@
-
-![SpatMiroNew](https://github.com/Daan645/look-and-feel-living-styleguide/assets/144009897/9dff5b42-ffdd-46f7-8711-193dd8859e4f)
-
-![SpatMiroOLD](https://github.com/Daan645/look-and-feel-living-styleguide/assets/144009897/314b3570-86ea-4416-8fba-5a5514a97ab5)
-
+<img width="500" alt="" src="https://github.com/Daan645/look-and-feel-living-styleguide/assets/144009897/9dff5b42-ffdd-46f7-8711-193dd8859e4f">
+<img width="500" alt="" src="https://github.com/Daan645/look-and-feel-living-styleguide/assets/144009897/314b3570-86ea-4416-8fba-5a5514a97ab5">
 
 **Typography**
 * Headings: headings, titels, subtitles, ...
