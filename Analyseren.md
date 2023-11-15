@@ -1,5 +1,5 @@
 ## Elementen verzamelen
-Voor dat we konden beginnen met het maken van de styleguide hebben we eerst alle elementen in kaart moeten brengen. Dit hebben we gedaan door middel van een miro board. Op dit bord hebben we alle elementen uit zoal de website van onze opdracht gever (sparwater) als onze eigen versie verzameld. Door dit in kaart te brengen kunnen we op deze manier alle elementen toevoegen aan de living style guide.
+Voor dat we konden beginnen met het maken van de styleguide hebben we eerst alle elementen in kaart moeten brengen. Dit hebben we gedaan door middel van een miro board. Op dit bord hebben we alle elementen uit zoal de website van onze opdracht gever (spatwater) als onze eigen versie verzameld. Door dit in kaart te brengen kunnen we op deze manier alle elementen toevoegen aan de living style guide.
 Op de foto's hieronder zie je ons miro board.
 
 
