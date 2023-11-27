@@ -3,7 +3,7 @@ Voor dat we konden beginnen met het maken van de styleguide hebben we eerst alle
 Op de foto's hieronder zie je ons miro board.
 
 
-<img width="500" alt="" style="rotate: transform: rotate(270deg);"src="https://github.com/Daan645/look-and-feel-living-styleguide/assets/144009897/9dff5b42-ffdd-46f7-8711-193dd8859e4f">
+<img width="500" alt="" "src="https://github.com/Daan645/look-and-feel-living-styleguide/assets/144009897/9dff5b42-ffdd-46f7-8711-193dd8859e4f">
 <img width="500" alt="" src="https://github.com/Daan645/look-and-feel-living-styleguide/assets/144009897/314b3570-86ea-4416-8fba-5a5514a97ab5">
 
 
